@@ -1,0 +1,47 @@
+@import 'variables';
+
+.products {
+    margin-top: $spacing-lg;
+    display: grid;
+    grid-template-columns: repeat(3, 32.66%);
+    column-gap: 1%;
+    row-gap: 4%;
+    width: 100%;
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: $border-radius-md;
+}
+
+.product-button {
+    display: block;
+    background-color: $secondary-color;
+    color: $text-light;
+    text-align: center;
+    padding: $spacing-xs 0;
+    border-radius: $border-radius-sm;
+    margin-top: $spacing-xs;
+    text-decoration: none;
+
+    &:hover {
+        background-color: $secondary-hover;
+    }
+}
+
+@media screen and (max-width: $breakpoint-tablet) {
+    .products {
+        grid-template-columns: repeat(2, 48.5%);
+        column-gap: 3%;
+    }
+}
+
+@media screen and (max-width: $breakpoint-mobile) {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: $spacing-2xl;
+    }
+}

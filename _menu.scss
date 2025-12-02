@@ -1,0 +1,15 @@
+@import 'variables';
+
+.menu {
+    display: flex;
+
+    li {
+        font-weight: $font-weight-bold;
+        margin-left: $spacing-md;
+
+        a {
+            color: $text-light;
+            text-decoration: none;
+        }
+    }
+}
